@@ -1,3 +1,4 @@
+
 <div class="container">
 
   <h2>Gestion des Hôtels</h2>
@@ -62,7 +63,6 @@
         <th>Nom</th>
         <th>Étoiles</th>
         <th>Prix</th>
-        <th>Action</th>
       </tr>
     </thead>
 
@@ -75,18 +75,6 @@
         <td>{{ h.etoiles }}</td>
         <td>{{ h.prixParNuit }}</td>
 
-        <td>
-
-          <button
-            class="btn btn-danger btn-sm"
-            (click)="delete(h.id!)">
-
-            Supprimer
-
-          </button>
-
-        </td>
-
       </tr>
 
     </tbody>
@@ -94,3 +82,4 @@
   </table>
 
 </div>
+```
