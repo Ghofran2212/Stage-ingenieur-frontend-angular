@@ -2,9 +2,11 @@ import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.scss'
+  template: `
+    <app-navbar></app-navbar>
+    <main style="min-height: calc(100vh - 64px)">
+      <router-outlet></router-outlet>
+    </main>
+  `
 })
-export class AppComponent {
-  title = 'tourisme-tn';
-}
+export class AppComponent {}
